@@ -10,7 +10,7 @@
 * error (null if there is no error)
 * devices (array with every device)
 
-### `icloud.getLocationOfDevice(device, callback)
+### `icloud.getLocationOfDevice(device, callback)`
 * error (null if there is no error)
 * address (address of device)
 
