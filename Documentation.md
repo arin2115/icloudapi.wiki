@@ -14,7 +14,7 @@
 * error (null if there is no error)
 * address (address of device)
 
-### `icloud.getDistanceOfDevice(device, latitude, longitude, callback)
+### `icloud.getDistanceOfDevice(device, latitude, longitude, callback)`
 * error (null if there is no error)
 * result.distance.text (Distance in kilometers)
 * result.duration.text (Duration in hours, minutes)
