@@ -7,6 +7,16 @@ var icloud = require("apple-icloudapi");
 icloud.icloudSettingsFile = "settings.json";
 ```
 
+### Settings file
+```json
+{
+    "apple_id": "mail@domain.tld",
+    "password": "password",
+    "googleApiKey": "google geocoding api key",
+    "trustToken": "leave empty if you don't have one"
+}
+```
+
 ### Get list of devices
 ```js
 icloud.getDevices(function(err, devices) {
