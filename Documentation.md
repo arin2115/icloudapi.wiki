@@ -1,9 +1,9 @@
 # Functions:
 
-* `icloud.getDevices(callback)`
-* `icloud.getLocationOfDevice(device, callback)`
-* `icloud.getDistanceOfDevice(device, latitude, longitude, callback)`
-* `icloud.alertDevice(deviceId, callback)`
+### `icloud.getDevices(callback)`
+### `icloud.getLocationOfDevice(device, callback)`
+### `icloud.getDistanceOfDevice(device, latitude, longitude, callback)`
+### `icloud.alertDevice(deviceId, callback)`
 
 # Callbacks:
 ### `icloud.getDevices(callback)`
